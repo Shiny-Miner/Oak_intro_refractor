@@ -33,7 +33,7 @@ void AddTextPrinterParameterized2(u8 windowId, u8 fontId, const u8 *str, u8 spee
                                   u8 fgColor, u8 bgColor, u8 shadowColor);
 void HideMessageBox(void);
 u8 GetFontAttribute(u8 fontId, u8 attr);
-void OakMenu_PrintText(u8 windowId, u8 fontId, u8 x, u8 y, u32 a, u32 b, const u8 *str);
+void OakMenu_PrintText(u8 windowId, u8 fontId, u8 x, u8 y, const u8 * color, u8 speed, const u8 *str);
 void DrawStdFrameWithCustomTileAndPalette(u8 windowId, bool8 copyToVram, u16 baseTileNum, u8 paletteNum);
 void ClearStdWindowAndFrame(u8 windowId, bool8 copyToVram);
 void ClearDialogWindowAndFrame(u8 windowId, bool8 copyToVram);
