@@ -21,10 +21,11 @@ u8 OakUI_ShowMultichoice(const struct WindowTemplate *template, const u8 *const 
     DrawStdFrameWithCustomTileAndPalette(windowId, TRUE, 0x214, 0xE);
     FillWindowPixelBuffer(windowId, 0x11);
     PutWindowTilemap(windowId);
+    const u8 sTextColor[3] = {0, 2, 3}; 
 
     for (i = 0; choices[i] != NULL; i++)
     {
-        OakMenu_PrintText(windowId, 2, 8, 1 + 16 * i, 1, 0, choices[i]);
+        OakMenu_PrintText(windowId, 2, 8, 1 + 16 * i, sTextColor, 0, choices[i]);
         count++;
     }
 
